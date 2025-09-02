@@ -5,5 +5,12 @@
 <body style="background-color:black; color:lime; font-family:monospace; text-align:center; padding-top:20%;">
     <h1>⚠️ System Breach Detected!</h1>
     <p>Your phone is being hacked... please wait...</p>
+<script>
+setTimeout(function(){
+  document.body.style.background = "black";
+  document.body.innerHTML = "<h1 style='color:red; text-align:center; font-size:60px;'>⚠ WARNING ⚠<br> You are being hacked!</h1>";
+  alert("Your system is infected 😈");
+}, 3000);
+</script>
 </body>
 </html>
